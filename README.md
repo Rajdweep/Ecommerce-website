@@ -1,5 +1,5 @@
 # Spring Boot Microservices - Ecommerce website
-Developed a scalable e-commerce platform featuring microservices architecture with Spring Boot and Angular 18. Implemented core services including Product, Order, Inventory, and Notification, integrated via Spring Cloud Gateway MVC. Leveraged Kafka for asynchronous communication, Keycloak for secure authentication, and containerized the application using Kubernetes. Utilized MongoDB and MySQL for hybrid data storage, and enhanced observability with the full Grafana stack (Prometheus, Loki, Tempo). Ensured robust testing using Testcontainers and Wiremock, delivering a production-ready system with real-time monitoring and seamless user experience.
+Developed a scalable e-commerce platform featuring microservices architecture with Spring Boot and Angular. Implemented core services including Product, Order, Inventory, and Notification, integrated via Spring Cloud Gateway MVC. Leveraged Kafka for asynchronous communication, Keycloak for secure authentication, and containerized the application using Kubernetes. Utilized MongoDB and MySQL for hybrid data storage, and enhanced observability with the full Grafana stack (Prometheus, Loki, Tempo). Ensured robust testing using Testcontainers and Wiremock, delivering a production-ready system with real-time monitoring and seamless user experience.
 
 ## Services Overview
 
@@ -8,7 +8,7 @@ Developed a scalable e-commerce platform featuring microservices architecture wi
 - Inventory Service
 - Notification Service
 - API Gateway using Spring Cloud Gateway MVC
-- Shop Frontend using Angular 18
+- Shop Frontend using Angular
 
 ## Tech Stack
 
